@@ -3,16 +3,18 @@
   "randomSeed": "0ea0ee953ed84cd9f18c614be2e2779d",
   "graph": {
     "viewport": {
-      "xmin": -11.367268371646489,
-      "ymin": -18.370915603043215,
-      "xmax": 14.121318054134758,
-      "ymax": 18.050483394223733
+      "xmin": -8.674957689493727,
+      "ymin": -37.548570858508,
+      "xmax": 13.90316731050627,
+      "ymax": 39.623464525670144
     },
+    "xAxisArrowMode": "BOTH",
+    "yAxisArrowMode": "BOTH",
     "__v12ViewportLatexStash": {
-      "xmin": "-11.367268371646489",
-      "xmax": "14.121318054134758",
-      "ymin": "-18.370915603043215",
-      "ymax": "18.050483394223733"
+      "xmin": "-8.674957689493727",
+      "xmax": "13.90316731050627",
+      "ymin": "-37.548570858508",
+      "ymax": "39.623464525670144"
     }
   },
   "expressions": {
@@ -20,7 +22,8 @@
       {
         "type": "folder",
         "id": "26",
-        "title": "Ticks"
+        "title": "Ticks",
+        "collapsed": true
       },
       {
         "type": "expression",
@@ -52,7 +55,8 @@
       {
         "type": "folder",
         "id": "35",
-        "title": "gameChecks"
+        "title": "gameChecks",
+        "collapsed": true
       },
       {
         "type": "expression",
@@ -85,7 +89,8 @@
       {
         "type": "folder",
         "id": "19",
-        "title": "BounderyCheck"
+        "title": "BounderyCheck",
+        "collapsed": true
       },
       {
         "type": "expression",
@@ -185,15 +190,34 @@
         "type": "expression",
         "id": "42",
         "folderId": "41",
-        "color": "#000000",
+        "color": "#2d70b3",
         "latex": "x\\ =\\ 10\\ \\left\\{-5\\le y\\ \\le5\\right\\}"
       },
       {
         "type": "expression",
         "id": "43",
         "folderId": "41",
-        "color": "#c74440",
+        "color": "#2d70b3",
         "latex": "x\\ =\\ -10\\ \\left\\{-5\\le y\\ \\le5\\right\\}"
+      },
+      {
+        "type": "folder",
+        "id": "54",
+        "title": "Buttons",
+        "collapsed": true
+      },
+      {
+        "type": "expression",
+        "id": "52",
+        "folderId": "54",
+        "color": "#c74440",
+        "latex": "\\operatorname{polygon}\\left((-100,-50),(100,-50),(100,50),(-100,50)\\right)",
+        "fill": true,
+        "fillOpacity": "0",
+        "clickableInfo": {
+          "enabled": true,
+          "latex": "p_{jump}"
+        }
       },
       {
         "type": "folder",
